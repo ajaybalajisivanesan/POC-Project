@@ -1,0 +1,10 @@
+<mvc:View
+    controllerName="laderaautomobiles.controller.hyundai"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page title=" HYUNDAI CARS">
+        <content>
+            <Text text="Category details will appear here."/>
+        </content>
+    </Page>
+</mvc:View>

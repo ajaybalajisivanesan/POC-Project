@@ -1,0 +1,189 @@
+{
+  "_version": "1.65.0",
+  "sap.app": {
+    "id": "laderaautomobiles",
+    "type": "application",
+    "i18n": "i18n/i18n.properties",
+    "applicationVersion": {
+      "version": "0.0.1"
+    },
+    "title": "{{appTitle}}",
+    "description": "{{appDescription}}",
+    "resources": "resources.json",
+    "sourceTemplate": {
+      "id": "@sap/generator-fiori:basic",
+      "version": "1.18.4",
+      "toolsId": "7e5f4ddb-2090-49c7-9a95-f49049c50238"
+    }
+  },
+  "sap.ui": {
+    "technology": "UI5",
+    "icons": {
+      "icon": "",
+      "favIcon": "",
+      "phone": "",
+      "phone@2": "",
+      "tablet": "",
+      "tablet@2": ""
+    },
+    "deviceTypes": {
+      "desktop": true,
+      "tablet": true,
+      "phone": true
+    }
+  },
+  "sap.ui5": {
+    "flexEnabled": false,
+    "dependencies": {
+      "minUI5Version": "1.139.0",
+      "libs": {
+        "sap.m": {},
+        "sap.ui.core": {}
+      }
+    },
+    "contentDensities": {
+      "compact": true,
+      "cozy": true
+    },
+    "models": {
+      "i18n": {
+        "type": "sap.ui.model.resource.ResourceModel",
+        "settings": {
+          "bundleName": "laderaautomobiles.i18n.i18n"
+        }
+      }
+    },
+    "resources": {
+      "css": [
+        {
+          "uri": "css/style.css"
+        }
+      ]
+    },
+    "routing": {
+      "config": {
+        "routerClass": "sap.m.routing.Router",
+        "controlAggregation": "pages",
+        "controlId": "app",
+        "transition": "slide",
+        "type": "View",
+        "viewType": "XML",
+        "path": "laderaautomobiles.view",
+        "async": true,
+        "viewPath": "laderaautomobiles.view"
+      },
+      "routes": [
+        {
+          "name": "Routeauto1",
+          "pattern": ":?query:",
+          "target": [
+            "TargetView1"
+          ]
+        },
+        {
+          "name": "Vehiclepages",
+          "pattern": "Vehicles/{vehicleindex}",
+          "target": "SecondView"
+        },
+        {
+          "name": "caracessories",
+          "pattern": "Accessories/{accessoriesIndex}",
+          "target": "ThirdView"
+        },
+        {
+          "name": "spareparts",
+          "pattern": "spareparts/{spareIndex}",
+          "target": "FourthView"
+        },
+        {
+          "name": "apparels",
+          "pattern": "apparels/{apparelsindex}",
+          "target": "FifthView"
+        },
+        {
+          "name": "bmw",
+          "pattern": "bmw/{bmwindex}",
+          "target": "sixthView"
+        },
+        {
+          "name": "audi",
+          "pattern": "audi/{audiindex}",
+          "target": "seventhView"
+        },
+        {
+          "name": "benz",
+          "pattern": "benz/{benzindex}",
+          "target": "EightithView"
+        },
+        {
+          "name": "volkswagon",
+          "pattern": "volkswagon/{volkswagonindex}",
+          "target": "NinthView"
+        },
+        {
+          "name": "hyundai",
+          "pattern": "hyundai/{hyundaiindex}",
+          "target": "tenthview"
+        },
+        {
+          "name": "honda",
+          "pattern": "honda/{hondaindex}",
+          "target": "Eleventhview"
+        }
+      ],
+      "targets": {
+        "TargetView1": {
+          "id": "View1",
+          "name": "automobile1"
+        },
+        "SecondView": {
+          "id": "Vehiclepage",
+          "name": "vehiclepages"
+        },
+        "ThirdView": {
+          "id": "caracessory",
+          "name": "caracessories"
+        },
+        "FourthView": {
+          "id": "spare",
+          "name": "spareparts"
+        },
+        "FifthView": {
+          "id": "apparels",
+          "name": "apparels"
+        },
+
+        "sixthView": {
+          "id": "bmw",
+          "name": "bmw"
+        },
+        "seventhView": {
+          "id": "audi",
+          "name": "audi"
+        },
+        "EightithView": {
+          "id": "benz",
+          "name": "benz"
+        },
+        "NinthView": {
+          "id": "volkswagon",
+          "name": "volkswagon"
+        },
+        "tenthview": {
+          "id": "hyundai",
+          "name": "hyundai"
+        },
+        "Eleventhview": {
+          "id": "honda",
+          "name": "honda"
+        }
+      }
+    },
+    "rootView": {
+      "viewName": "laderaautomobiles.view.App",
+      "type": "XML",
+      "id": "App",
+      "async": true
+    }
+  }
+}

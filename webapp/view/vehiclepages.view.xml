@@ -1,0 +1,36 @@
+<mvc:View
+    controllerName="laderaautomobiles.controller.vehiclepages"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+     <Page>
+          <customHeader>
+    <Toolbar class="customHeaderBar">
+        <Image src="Images/large 2.png"  
+               class="headerLogo"/>
+    </Toolbar>
+</customHeader>
+
+        <content>
+            <HBox alignItems="Center" justifyContent="SpaceAround" height="100%">
+            <FlexBox
+                wrap="Wrap"
+                justifyContent="Center"
+                alignItems="Center"
+                items="{/Vehicletypes}"
+                class="tileContainer2">
+
+                <items >
+                    <GenericTile
+                        header="{title}"
+                        press=".onVehiclePress"
+                        class="customTile"
+                        frameType="TwoByOne"
+                        backgroundImage="{image}">
+
+                    </GenericTile>
+                </items>
+            </FlexBox>
+            </HBox>
+        </content> 
+             </Page> 
+</mvc:View>

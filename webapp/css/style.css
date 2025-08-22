@@ -1,0 +1,208 @@
+.tileContainer {
+  width: 100%;
+  margin-top: 200px;
+  /* Optional spacing from header */
+}
+
+.sapMGTTitle {
+  color: #050200 !important;
+  /* Pick your color */
+  font-weight: bolder;
+}
+
+.catalogTile {
+  width: 220px;
+  height: 220px;
+  margin: 12px;
+}
+
+/* .pageBackground {
+  background-image: url("https://wallpaperaccess.com/full/48831.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+} */
+
+.pageBackground {
+  background-color: whitesmoke;
+}
+
+.pageBackground2 {
+  background-image: url("https://i.ytimg.com/vi/Cbn1cxTb7kw/maxresdefault.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+
+.tileHeaderText .sapMGTHeader {
+  background-color: rgba(0, 0, 0, 0.5);
+  /* semi-transparent black */
+  color: black !important;
+  /* white text */
+  font-weight: bold;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.carNameLabel .sapMGTTitle,
+.carNameLabel .sapMGT .sapMGTTitle {
+  color: #050200 !important;
+  font-weight: bolder !important;
+  text-shadow:
+    -1px -1px 0 white,
+    1px -1px 0 white,
+    -1px 1px 0 white,
+    1px 1px 0 white;
+}
+
+.landingPageBg {
+  background-image: url("https://tse1.mm.bing.net/th/id/OIP.GcqZMKkSRI-3XqrjZeuNigHaEK?rs=1&pid=ImgDetMain&o=7&rm=3");
+  /* use your car image */
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  /* full page */
+  width: 100%;
+  color: white;
+  text-shadow: 1px 1px 2px black;
+}
+
+
+.customTile {
+  border: 15px solid #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.893);
+  margin: 10px;
+  cursor: grab;
+  background-color: white;
+  transition: transfor 0.2s ease;
+}
+
+.customTile:hover {
+  transform: scale(1.05);
+}
+
+.tileImage {
+  border-radius: 2px;
+  object-fit: cover;
+  cursor: grab;
+}
+
+.tileTitle {
+  font-weight: bold;
+  font-size: 1rem;
+  margin-top: 50px;
+  text-align: center;
+}
+
+.tileContainer2 {
+  width: 100%;
+  margin-top: 60px;
+  /* Optional spacing from header */
+}
+
+.tileImage2 {
+  width: 100%;
+  height: 150px;
+  object-fit: contain;
+  /* Show full car */
+  display: block;
+  margin: auto;
+}
+
+.sapMBar {
+  height: 6rem !important;
+  /* increase height */
+  padding: 0 1rem;
+  /* optional: add some spacing */
+  align-items: center;
+  /* vertically center content */
+}
+
+
+/* .customHeaderBar {
+    height: 6rem !important;        
+    align-items: center !important; 
+    padding: 0rem;
+} */
+
+.customHeaderBar {
+  background-color: #f2f2f2;
+  border: 3px solid black;
+  height: 6rem !important;
+  justify-content: left;
+  /* Center logo */
+  align-items: center;
+  padding: 10px;
+}
+
+.headerLogo {
+  height: 150px;
+  width: 300px;
+}
+
+.headerTitle {
+  font-size: 1.8rem;
+  /* make title bigger */
+  font-weight: bold;
+}
+
+.customTile2 {
+  width: 250px;
+  /* same size for all tiles */
+  margin-top: 100px;
+  height: 200px;
+  margin: 15px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+  /* keep content inside */
+  text-align: center;
+  padding-right: 20%;
+  /* center the image */
+  position: relative;
+
+}
+
+.customTile .sapMGTContent img,
+.tileImage2 {
+  width: 100%;
+  height: 150px;
+  /* fixed height */
+  object-fit: contain;
+  /* keeps full car visible (like BMW) */
+  display: block;
+  margin: auto;
+}
+
+.customPrice {
+  font-weight: bold !important;
+  color: #222 !important;
+  /* Darker text */
+  font-size: 1rem !important;
+  text-align: right !important;
+}
+
+.carName {
+  font-weight: bold;
+  color: #000;
+  /* dark */
+  font-size: 1rem;
+}
+
+.priceOverlay {
+  position: absolute;
+  top: 5px;   /* distance from top */
+  right: 5px; /* distance from right */
+  z-index: 2; /* stay above background */
+}
+
+.carPrice {
+  font-weight: bold;
+  color: #1a237e;   /* dark blue */
+  font-size: 1rem;
+  background: rgba(255,255,255,0.7); /* optional white bg */
+  padding: 2px 8px;
+  border-radius: 4px;
+}

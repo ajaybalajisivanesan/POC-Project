@@ -1,0 +1,59 @@
+<mvc:View
+    controllerName="laderaautomobiles.controller.bmw"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <Page title="BMW CARS" class="pageBackground">
+
+
+         <customHeader>
+        <Toolbar class="customHeaderBar">
+
+
+            <Image src="Images/large 2.png" class="headerLogo"/>
+
+
+            <ToolbarSpacer/>
+
+            <Label text="Enable Prices:"/>
+            <Switch id="priceSwitchs"
+             state="false"
+             change="onPriceSwitchChange" 
+             class="sapUiTinyMarginBegin"/>
+
+            <Button id="cartBt" 
+            icon="sap-icon://cart" 
+            text="Vehicle Cart"
+            class="sapUiTinyMarginBegin" press=".onCartPress"/>
+
+
+        </Toolbar>
+    </customHeader>
+<content>
+                        
+            <FlexBox
+                 wrap="Wrap"
+    justifyContent="Center"
+    alignItems="Center"
+    class="tileContainer2"
+    items="{
+        path: '/BMWvariants'
+    }">         
+
+  
+                       <GenericTile
+                        header="{title}"
+                        press=".onbmwPress"
+                        class="customTile2 "
+                        frameType="TwoByOne"
+                        backgroundImage="{image}" >
+ <TileContent class="priceOverlay">
+            <Text text="{= ${/showPrice} ? ${price} : '' }" class="carPrice"/>     
+    </TileContent>
+                    </GenericTile>
+                    
+            </FlexBox>
+
+        </content> 
+    </Page>
+</mvc:View>

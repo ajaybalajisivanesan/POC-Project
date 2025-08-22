@@ -1,0 +1,22 @@
+<mvc:View xmlns:mvc="sap.ui.core.mvc" xmlns="sap.m"
+    controllerName="laderaautomobiles.controller.caracessories">
+
+    <Page title="Car Accessories" class= "pageBackground2">
+    
+    <headerContent>
+        <Button text="Add to Cart" press=".onAddToCart" type="Emphasized"/>
+    </headerContent>
+
+        <content>
+            <List id="accessoriesList"
+                mode="MultiSelect"
+                  items="{
+                    path: '/Accessories',
+                    templateShareable: false
+                  }"
+                  headerText="Accessories Catalog">
+                <StandardListItem title="{name}" description="{Category}" />
+            </List>
+        </content>
+    </Page>
+</mvc:View>

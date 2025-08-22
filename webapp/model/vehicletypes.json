@@ -1,0 +1,28 @@
+{
+    "Vehicletypes": [
+        {
+            "title": "BMW",
+            "image": "https://www.i4talk.com/attachments/bmw-i4-mineral-white-metallic-jpg.863/"
+        },
+        {
+            "title": "Audi",
+            "image": "https://img.sm360.ca/ir/w640h390c/images/newcar/ca/2023/audi/e-tron-gt-quattro/base-e-tron/coupe/exteriorColors/2023_audi_e-tron-gt-quattro_base_032_gsn.png" 
+        },
+        {
+            "title": "Mercedes-Benz",
+            "image": "https://www.mercedes-benz.com.au/content/dam/hq/passengercars/cars/a-class/hatchback-w177-fl-pi/modeloverview/08-2022/images/mercedes-benz-a-class-w177-696x392-08-2022.jpg"
+        },
+        {
+            "title": "volkswagan",
+            "image": "https://imgd-ct.aeplcdn.com/0x0/n/cw/ec/101055/virtus-exterior-right-front-three-quarter.jpeg?isig=0&q=75"
+        },
+        {
+            "title": "Hyundai",
+            "image": "https://cut-images.roadster.com/uploads/759362-1647630836_1280.png"
+        },
+        {
+            "title": "honda",
+            "image": "https://content.carlelo.com/uploads/variant-option/gWIWnKM84Yo6GJ6Dn4o63V4qLYBWqN4CrpCJ2MtL.webp"
+        }
+    ]
+}
