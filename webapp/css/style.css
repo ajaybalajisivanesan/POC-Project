@@ -1,6 +1,6 @@
 .tileContainer {
   width: 100%;
-  margin-top: 200px;
+  margin-top: 150px;
   /* Optional spacing from header */
 }
 
@@ -98,7 +98,7 @@
 
 .tileContainer2 {
   width: 100%;
-  margin-top: 60px;
+  margin-top: 100px;
   /* Optional spacing from header */
 }
 
@@ -206,3 +206,55 @@
   padding: 2px 8px;
   border-radius: 4px;
 }
+
+.loginPage {
+  background: #fffffe;
+}
+
+.loginImage {
+  width: 200%;
+  height: 105%;
+  background-position:left ; 
+}
+
+.loginPanel {
+  background: transparent !important;  /* no white background */
+  box-shadow: none !important;         /* remove shadow */
+  border: none !important;             /* remove border */
+}
+
+.loginLogo {
+  width: 200px;   /* adjust size */
+  height: auto;
+  margin-bottom: 15px;  /* spacing below logo */
+  margin-left: 10px;
+}
+
+.sapMPanelBG {
+  background-color: transparent !important;
+}
+
+/* Fullscreen background image */
+.backgroundImage {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+   /* Sends image to the back */
+}
+
+.addtocart {
+  position: absolute;
+  right: 20px; /* adjust as needed */
+  top: 20px;
+}
+
+.fullCarousel {
+    height: 100vh !important;   /* Full viewport height */
+    width: 100vw !important;    /* Full viewport width */
+    margin: 0;
+    padding: 0;
+}
+
+

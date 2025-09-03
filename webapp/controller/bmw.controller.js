@@ -6,10 +6,10 @@ sap.ui.define([
     "use strict";
 
     return Controller.extend("laderaautomobiles.controller.bmw", {
-        onInit: function () {
-            // Base data
+        onInit: function () { 
+            // Initial sample data
             var oData = {
-                showPrice: false, // add property for price visibility
+                showPrice: false,
                 BMWvariants: [
                     {
                         title: "BMW 3 Series",
@@ -44,15 +44,53 @@ sap.ui.define([
                 ]
             };
 
-            // Create model and set at view level
+            // Create JSON model
             var oModel = new JSONModel(oData);
+
+            // Store the "master copy" for filtering
+            oModel.setProperty("/AllBMWvariants", oData.BMWvariants);
+
+            // Set model at view level
             this.getView().setModel(oModel);
         },
 
         onPriceSwitchChange: function (oEvent) {
-            var bState = oEvent.getParameter("state"); // true/false
+            var bState = oEvent.getParameter("state"); 
             var oModel = this.getView().getModel();
             oModel.setProperty("/showPrice", bState);
-        }
+        },
+
+        onbmwPress: function (oEvent) {
+            var oItem = oEvent.getSource().getBindingContext().getObject();
+
+            if (oItem.title === "BMW 3 Series") {
+                var oRouter = sap.ui.core.UIComponent.getRouterFor(this);
+                oRouter.navTo("bmw3series", {
+                    bmw3seriesindex: oItem.title 
+                });
+            }
+        },
+
+onCarSelected: function (evt) {
+    // Works for both 'search' and 'liveChange'
+    var searchString = evt.getParameter("query") || evt.getParameter("newValue") || "";
+    var oModel = this.getView().getModel();
+    var aAllCars = oModel.getProperty("/AllBMWvariants") || [];
+
+    // If nothing typed → reset to all cars
+    if (!searchString.trim()) {
+        oModel.setProperty("/BMWvariants", aAllCars);
+        return;
+    }
+
+    // Filter by title
+    var aFilteredCars = aAllCars.filter(function (car) {
+        var title = (car.title || "").toLowerCase();
+        return title.includes(searchString.toLowerCase());
+    });
+
+    // Update model → UI updates automatically
+    oModel.setProperty("/BMWvariants", aFilteredCars);
+}
     });
 });

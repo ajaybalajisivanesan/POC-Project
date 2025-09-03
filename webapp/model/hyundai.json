@@ -1,0 +1,28 @@
+{
+    "Hyundaivariants": [
+        {
+            "title": "Hyundai Creta",
+            "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/vehicle-thumbnail/Thumbnail/creta-thumbnail-pc.png"
+        },
+        {
+            "title": "Hyundai Venue",
+            "image": "https://images.91wheels.com/assets/b_images/main/models/profile/profile1640326458.jpg?width=360" 
+        },
+        {
+            "title": "Hyundai Verna",
+            "image": "https://www.hyundai.com/content/dam/hyundai/in/en/data/vehicle-thumbnail/Thumbnail/verna_thumbanil_pc.png"
+        },
+        {
+            "title": "Hyundai Tucson",
+            "image": "https://www.cvsltd.co.uk/wp-content/uploads/2020/09/Hyundai-Tucson-front-and-side-view.png"
+        },
+        {
+            "title": "Hyundai i20",
+            "image": "https://images.91wheels.com/assets/c_images/gallery/hyundai/i20/hyundai-i20-9-1652947163.jpg?q=75"
+        },
+        {
+            "title": "Hyundai Alcazar",
+            "image": "https://img.autocarindia.com/model/uploads/modelimages/Hyundai-Alcazar-120920241354.jpg"
+        }
+    ]
+}

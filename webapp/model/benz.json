@@ -1,0 +1,28 @@
+{
+    "BENZvariants": [
+        {
+            "title": "Mercedes-Benz A-Class",
+            "image": "https://www.mercedes-benz.com.tw/content/dam/hq/passengercars/cars/a-class/hatchback-w177-fl-pi/modeloverview/08-2022/images/mercedes-benz-a-class-w177-696x392-08-2022.jpg"
+        },
+        {
+            "title": "Mercedes-Benz C-Class",
+            "image": "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/C-Class/11760/1727412303282/Hightech-Silber-Metallic_b9bfc6.jpg?imwidth=890&impolicy=resize" 
+        },
+        {
+            "title": "Mercedes-Benz E-Class",
+            "image": "https://tse2.mm.bing.net/th/id/OIP.1D6lpcT8ARRYpcgCTspqTQHaFj?cb=thfc1&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+            "title": "Mercedes-Benz S-Class",
+            "image": "https://images.drivespark.com/webp/fit-in/640x480/car-image/car/37923980-mercedes_benz_s_class.jpg"
+        },
+        {
+            "title": "Mercedes-Benz GLA",
+            "image": "https://images.drivespark.com/webp/fit-in/640x480/car-image/car/37923980-mercedes_benz_s_class.jpg"
+        },
+        {
+            "title": "Mercedes-Benz GLE",
+            "image": "https://www.mercedes-benz.co.in/content/dam/hq/passengercars/cars/gle/gle-suv-v167-pi/modeloverview/06-2022/images/mercedes-benz-gle-suv-v167-modeloverview-696x392-06-2022.png"
+        }
+    ]
+}

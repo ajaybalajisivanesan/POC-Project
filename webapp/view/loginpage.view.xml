@@ -1,0 +1,45 @@
+ <mvc:View
+    controllerName="laderaautomobiles.controller.loginpage"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <Page showHeader="false"  class="loginPage" >
+
+        <content>
+            <FlexBox
+                direction="Row"
+                width="100%"
+                height="100%"
+                justifyContent="Center"
+                alignItems="Center"
+                class="loginContainer">
+
+                <!-- LEFT SIDE IMAGE / ILLUSTRATION -->
+                <VBox width="50%" height="100%" class="leftSection">
+                    <Image src="Images/13650.webp" class="loginImage"/>
+                </VBox>
+
+                <!-- RIGHT SIDE LOGIN FORM -->
+                <VBox width="50%" height="100%" class="rightSection" alignItems="Center" justifyContent="Center">
+                <Panel class="loginPanel" width="320px">
+                <VBox class="sapUiSmallMargin">
+
+                 <Image src="Images/large 2.png" class="loginLogo"/>
+
+                            <Text text="ALREADY MEMBERS" class="loginHeader"/>
+                            
+                            <Input id="username" placeholder="Enter Username" valueLiveUpdate="true"/>
+                            <Input id="password" type="Password" placeholder="Enter your password"/>
+
+                            <Button text="SIGN IN" type="Emphasized" press=".onLoginPress" class="loginButton"/>
+
+                            <Text text="Don’t have an account yet ?" class="smallText"/>
+                            <Link text="Create an account" press=".onRegisterPress"/>
+                        </VBox>
+                    </Panel>
+                </VBox>
+
+            </FlexBox>
+        </content>
+    </Page>    
+</mvc:View>

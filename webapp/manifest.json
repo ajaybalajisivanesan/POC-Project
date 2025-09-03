@@ -73,9 +73,25 @@
         "viewPath": "laderaautomobiles.view"
       },
       "routes": [
-        {
-          "name": "Routeauto1",
+
+            {
+          "name": "Routeauto0",
           "pattern": ":?query:",
+          "target": [
+            "loginpage"
+          ]
+        },
+
+                  {
+          "name": "carousel",
+          "pattern": "carousel/{carouselindex}",
+          "target": [
+            "Carouselpage"
+          ]
+        },
+        {
+          "name": "automobile1",
+          "pattern": "target/{targetindex}",
           "target": [
             "TargetView1"
           ]
@@ -129,9 +145,26 @@
           "name": "honda",
           "pattern": "honda/{hondaindex}",
           "target": "Eleventhview"
+        },
+         {
+          "name": "bmw3series",
+          "pattern": "bmw3series/{bmw3seriesindex}",
+          "target": "twelevthview"
         }
       ],
+
+  
       "targets": {
+        
+            "loginpage":{
+             "id": "loginpage",
+          "name": "loginpage"
+      },
+            "Carouselpage":{
+             "id": "carousel",
+           "name": "carousel"
+      },
+
         "TargetView1": {
           "id": "View1",
           "name": "automobile1"
@@ -176,7 +209,11 @@
         "Eleventhview": {
           "id": "honda",
           "name": "honda"
-        }
+        },
+ "twelevthview": {
+          "id": "bmw3series",
+          "name": "bmw3series"
+ }
       }
     },
     "rootView": {

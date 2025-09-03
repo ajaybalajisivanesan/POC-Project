@@ -1,0 +1,28 @@
+{
+    "AUDIvariants": [
+        {
+            "title": "Audi A4",
+            "image": "https://cdni.autocarindia.com/Utils/ImageResizer.ashx?n=https://cms.haymarketindia.net/model/uploads/modelimages/Audi-A4-030420241601.jpg&h=578&w=872&c=1"
+        },
+        {
+            "title": "Audi A6",
+            "image": "https://tse4.mm.bing.net/th/id/OIP.yV74lx-xsXyR0T3gjjvHFgHaD4?cb=thfc1&w=1000&h=525&rs=1&pid=ImgDetMain&o=7&rm=3" 
+        },
+        {
+            "title": "Audi Q3",
+            "image": "https://tse4.mm.bing.net/th/id/OIP.7DCKzf8sHKIsGLU9uWYeOQHaFj?cb=thfc1&w=640&h=480&rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+            "title": "Audi e-tron",
+            "image": "https://file.kelleybluebookimages.com/kbb/base/evox/CP/13680/2019-Audi-e-tron-front_13680_032_2400x1800_H1H1.png"
+        },
+        {
+            "title": "Audi R8",
+            "image": "https://www.cartouchuppaint.com.au/wp-content/uploads/2016/11/Audi_R8-300x149.png"
+        },
+        {
+            "title": "Audi Q5",
+            "image": "https://cdni.autocarindia.com/Utils/ImageResizer.ashx?n=https://cms.haymarketindia.net/model/uploads/modelimages/Audi-Q5-240120221129.jpg&w=730&h=484&q=75&c=1"
+        }
+    ]
+}

@@ -1,7 +1,8 @@
 <mvc:View
     controllerName="laderaautomobiles.controller.bmw"
     xmlns:mvc="sap.ui.core.mvc"
-    xmlns="sap.m">
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core">
 
     <Page title="BMW CARS" class="pageBackground">
 
@@ -10,7 +11,9 @@
         <Toolbar class="customHeaderBar">
 
 
-            <Image src="Images/large 2.png" class="headerLogo"/>
+          <SearchField width= "20%"
+          placeholder="Search BMW cars..." 
+          liveChange=" onCarSelected "/>
 
 
             <ToolbarSpacer/>
@@ -23,9 +26,13 @@
 
             <Button id="cartBt" 
             icon="sap-icon://cart" 
-            text="Vehicle Cart"
+            text="View Cart"
             class="sapUiTinyMarginBegin" press=".onCartPress"/>
 
+ <!-- <Button id="addBt" 
+            icon="sap-icon://cart" 
+            text="Add To Cart"
+            class="sapUiTinyMarginBegin" press=".onaddPress"/> -->
 
         </Toolbar>
     </customHeader>
@@ -39,14 +46,14 @@
     items="{
         path: '/BMWvariants'
     }">         
-
-  
                        <GenericTile
                         header="{title}"
                         press=".onbmwPress"
                         class="customTile2 "
                         frameType="TwoByOne"
                         backgroundImage="{image}" >
+
+                        
  <TileContent class="priceOverlay">
             <Text text="{= ${/showPrice} ? ${price} : '' }" class="carPrice"/>     
     </TileContent>

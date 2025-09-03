@@ -2,9 +2,63 @@
     controllerName="laderaautomobiles.controller.honda"
     xmlns:mvc="sap.ui.core.mvc"
     xmlns="sap.m">
-    <Page title=" HONDA CARS">
-        <content>
-            <Text text="Category details will appear here."/>
-        </content>
+     <Page class="pageBackground">
+
+
+         <customHeader>
+        <Toolbar class="customHeaderBar">
+
+
+          <SearchField width= "20%"
+          placeholder="Search Honda cars..." 
+          liveChange=" onCarSelected3 "/>
+
+
+            <ToolbarSpacer/>
+
+            <Label text="Enable Prices:"/>
+            <Switch id="priceSwitchs6"
+             state="false"
+             change="onPriceSwitchChange" 
+             class="sapUiTinyMarginBegin"/>
+
+            <Button id="cartBt6" 
+            icon="sap-icon://cart" 
+            text="View Cart"
+            class="sapUiTinyMarginBegin" press=".onCartPress"/>
+
+ <!-- <Button id="addBt" 
+            icon="sap-icon://cart" 
+            text="Add To Cart"
+            class="sapUiTinyMarginBegin" press=".onaddPress"/> -->
+
+        </Toolbar>
+    </customHeader>
+<content>
+                        
+            <FlexBox
+                 wrap="Wrap"
+    justifyContent="Center"
+    alignItems="Center"
+    class="tileContainer2"
+    items="{
+        path: '/Hondavariants'
+    }">         
+                       <GenericTile
+                        header="{title}"
+                        press=".onbmwPress"
+                        class="customTile2 "
+                        frameType="TwoByOne"
+                        backgroundImage="{image}" >
+
+                        
+ <TileContent class="priceOverlay">
+            <Text text="{= ${/showPrice} ? ${price} : '' }" class="carPrice"/>     
+    </TileContent>
+                    </GenericTile>
+                    
+            </FlexBox>
+
+        </content> 
     </Page>
 </mvc:View>

@@ -1,0 +1,20 @@
+<mvc:View
+    controllerName="laderaautomobiles.controller.bmw3series"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <Page showHeader="false" class="customPage">
+
+        <content>
+            <!-- Fullscreen Background Image -->
+            <Image
+                src="Images/download (1).png"
+                class="backgroundImage"
+                densityAware="false"/>
+                
+                <!-- Only Add to Cart Button -->
+                <Button text="Add to Cart" type="Emphasized" press=".onAddToCart" class="addtocart"/>
+        
+        </content>
+    </Page>
+</mvc:View>
